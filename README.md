@@ -6,9 +6,9 @@
 
 <h3>I'm a passionate Electrical and Computer Engineering Student @ NC State.</h3>
 
- - 📈 ECE Junior
- - 🤔 Currently Learning: Microarchitecture & Verification
- - ⚡️ I'm actively looking for internship opportunities!
+ - ECE Junior
+ - Currently Learning: Microarchitecture & Verification
+ - I'm actively looking for internship opportunities!
 
 
 ## Socials
