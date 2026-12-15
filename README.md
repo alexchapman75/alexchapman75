@@ -4,13 +4,6 @@
 **alexchapman75/alexchapman75** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 -->
 
-<h3>I'm a passionate Electrical and Computer Engineering Student @ NC State.</h3>
-
- - ECE Junior
- - Currently Learning: Microarchitecture & Verification
- - I'm actively looking for internship opportunities!
-
-
 ## Socials
 
 <div align="left">
